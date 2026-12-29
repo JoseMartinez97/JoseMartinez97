@@ -1,38 +1,44 @@
 # José María Martínez
 
-**Senior Frontend / Product & Design Engineer** · React · TypeScript · Design Systems · Applied AI
+**Senior product engineer: frontend and applied AI.** Based in Valencia, Spain.
 
-8+ years building production web architecture, design systems, and cross-platform mobile apps (React Native / Expo), alongside applied AI systems (RAG recommenders, serverless agents, Python/FastAPI, and Supabase).
+I have spent 8+ years building web and mobile products, and I am a partner at [Kaizencode](https://www.kaizencode.es/en/), a three-developer software company. Lately I put language models inside real products, with the checks that make them safe to use.
 
-Most of my day-to-day production work lives in private enterprise and client repositories — below is my flagship public project built from scratch to show how I approach architecture, product UX, and verifiable AI.
+[LinkedIn](https://www.linkedin.com/in/jose-mar%C3%ADa-mart%C3%ADnez-840165172/) · [Kaizencode](https://www.kaizencode.es/en/)
 
----
+## Selected work
 
-## Featured Project
+### A WhatsApp bot that updates a client's website
 
-### [`receipts`](https://github.com/JoseMartinez97/receipts) — F1 Telemetry Audit & Daily 5-Round Game
+[Lasercom](https://lasercom.es/) is a laser cutting workshop. They send a photo of a finished piece, and the bot writes the entry in Spanish and English, retouches the photo and replies with a preview. Nothing goes live until they tap "Publish". A voice note is enough to change their opening hours.
 
-> **Live demo:** [receipts-f4-b51b.vercel.app](https://receipts-f4-b51b.vercel.app) · **Source:** [github.com/JoseMartinez97/receipts](https://github.com/JoseMartinez97/receipts)
+- **The model proposes, code decides.** Gemini reads photos, text and audio and returns JSON, which is validated with Zod.
+- **Every website change is a Git branch.** It has to pass the site's type check and lint before it can be published.
+- **It asks when it is unsure.** The model returns its doubts as questions for the owner instead of filling the gaps.
 
-An interactive 5-round F1 audit game and telemetry explorer that audits AI-style analytical claims against **66,484 real 2023–2025 Formula 1 laps** — running **100% locally in the browser** via **DuckDB-WASM** with zero backend and zero external network calls.
+TypeScript · Gemini API · WhatsApp Cloud API · Astro
 
-[![receipts F1 telemetry audit explorer](https://raw.githubusercontent.com/JoseMartinez97/receipts/main/docs/media/simpson-explorer.png)](https://receipts-f4-b51b.vercel.app)
+[Case study](https://www.kaizencode.es/en/projects/lasercom/) · [Website source](https://github.com/JoseMartinez97/lasercom-web) (the bot's code is private)
 
-- **Deterministic 3-layer verifier:** compiles a Zod-validated `QueryAST` to DuckDB SQL (`L1 execution`), checks statistical methodology & Simpson's paradox across tyre compounds (`L2 methodology`), and validates every number & causal claim in prose (`L3 grounding`).
-- **Design engineering & accessibility:** custom F1 broadcast UI with self-hosted `Titillium Web` + `JetBrains Mono`, diverging compound-reversal visualizer, syntax-highlighted SQL inspector, View Transitions API, and **Lighthouse Accessibility 100** (WCAG 2.1 AA verified via `@axe-core/playwright`).
-- **Tested end-to-end:** 38 unit/integration tests, 14/14 deterministic verifier evals in CI, and 24 cross-browser Playwright E2E tests across Chromium, Firefox, and WebKit.
+### receipts: spot the F1 stat lie
 
----
+A daily game and data explorer that checks claims about Formula 1 against 66,484 real laps, entirely in the browser.
 
-## Focus & Stack
+[![The receipts explorer showing a Simpson's paradox](https://raw.githubusercontent.com/JoseMartinez97/receipts/main/docs/media/simpson-explorer.png)](https://github.com/JoseMartinez97/receipts)
 
-| Area | Tools & Technologies |
-|---|---|
-| **Frontend & Design Engineering** | React, TypeScript (strict), Next.js, Design Systems, CSS Architecture, WCAG 2.1 AA, Playwright |
-| **Mobile** | React Native, Expo (iOS & Android) |
-| **Applied AI & Data** | DuckDB-WASM, RAG pipelines, Serverless Agents, Python, FastAPI, Supabase |
+- **A three-layer verifier** re-runs the query, checks the statistical method, and checks every number in the sentence.
+- **No language model yet.** The verifier is deterministic, and it is the groundwork for auditing what models claim about data.
+- **Tested in CI**, with unit tests, verifier evals, browser tests and an accessibility audit.
 
----
+React · TypeScript · DuckDB-WASM · Playwright
 
-<!-- TODO(José María): add your LinkedIn, portfolio URL, or preferred contact email -->
-*Open to Senior Frontend, Product Engineer, and Design Engineer roles.*
+[Play it](https://receipts-f4-b51b.vercel.app) · [Source](https://github.com/JoseMartinez97/receipts)
+
+## What I work with
+
+- **Frontend:** React, TypeScript, Next.js, Astro, design systems, accessibility
+- **Mobile:** React Native, Expo
+- **Applied AI:** structured outputs, multimodal input, RAG with LangGraph and LanceDB, evals against real models
+- **Backend:** Python, FastAPI, Node.js, Supabase
+
+Open to senior product engineer, frontend and applied AI roles. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/jose-mar%C3%ADa-mart%C3%ADnez-840165172/).
