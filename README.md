@@ -32,7 +32,7 @@ A daily game and data explorer that checks claims about Formula 1 against 66,484
 
 React · TypeScript · DuckDB-WASM · Playwright
 
-[Play it](https://receipts-f4-b51b.vercel.app) · [Source](https://github.com/JoseMartinez97/receipts)
+[Play it](https://receipts-orcin.vercel.app) · [Source](https://github.com/JoseMartinez97/receipts)
 
 ## What I work with
 
